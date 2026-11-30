@@ -1,0 +1,9 @@
+{
+  "name": "BolMechanic",
+  "short_name": "BolMechanic",
+  "description": "Hands-Free Voice Diagnostic & Billing Copilot for Indian Auto Mechanics",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0c10",
+  "theme_color": "#f97316"
+}

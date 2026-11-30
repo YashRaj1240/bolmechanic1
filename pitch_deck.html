@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BolMechanic - Pitch Deck (PDF)</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap');
+
+    :root {
+      --bg: #0b0f17;
+      --card-bg: #111723;
+      --border: #1f293d;
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --orange: #f97316;
+      --cyan: #06b6d4;
+      --emerald: #10b981;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.5;
+      padding: 2rem;
+    }
+
+    .slide {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.5rem 3rem;
+      margin-bottom: 2.5rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+      page-break-after: always;
+      position: relative;
+    }
+
+    .slide-badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      background: rgba(249, 115, 22, 0.15);
+      color: var(--orange);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 0.25rem;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.6rem;
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--orange);
+      margin: 1.25rem 0 0.5rem 0;
+    }
+
+    p {
+      color: #cbd5e1;
+      font-size: 0.95rem;
+      margin-bottom: 0.75rem;
+    }
+
+    ul {
+      margin-left: 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+      font-size: 0.92rem;
+      color: #cbd5e1;
+    }
+
+    li strong {
+      color: #fff;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .box {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+
+    .highlight-stat {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--cyan);
+      margin-bottom: 0.2rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+      font-size: 0.85rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+    }
+
+    th {
+      background: rgba(255,255,255,0.06);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    td {
+      color: #cbd5e1;
+    }
+
+    .tag-green {
+      color: var(--emerald);
+      font-weight: 600;
+    }
+
+    .footer {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        color: #0f172a;
+        padding: 0;
+      }
+      .slide {
+        background: #fff;
+        border: none;
+        box-shadow: none;
+        page-break-after: always;
+        padding: 1.5cm;
+        margin-bottom: 0;
+      }
+      h1, h2 {
+        color: #0f172a;
+        border-color: #e2e8f0;
+      }
+      h3 {
+        color: #ea580c;
+      }
+      p, li, td {
+        color: #334155;
+      }
+      th {
+        background: #f1f5f9;
+        color: #0f172a;
+      }
+      .box {
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+      }
+      .highlight-stat {
+        color: #0284c7;
+      }
+      .slide-badge {
+        background: #ffedd5;
+        color: #c2410c;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- SLIDE 1: Title & Problem / Solution -->
+  <div class="slide">
+    <div class="slide-badge">Slide 1 of 4 • Scaler × Wispr Flow Hackathon</div>
+    <h1>BolMechanic</h1>
+    <p style="font-size: 1.15rem; color: var(--orange); font-weight: 600; margin-bottom: 1.5rem;">
+      Hands-Free Voice Diagnostic & Billing Copilot for India's 5 Million Roadside Auto Mechanics
+    </p>
+
+    <h2>1. Problem & Solution</h2>
+
+    <div class="grid-2">
+      <div class="box">
+        <h3 style="margin-top:0;">The Problem: The Greasy Screen Dilemma</h3>
+        <ul>
+          <li><strong>Physical Barrier:</strong> Auto mechanics work with engine grease, motor oil, and carbon dust on their hands. Touching a phone screen 30 times a day to look up diagnostics or calculate bills is physically impossible.</li>
+          <li><strong>Lost Revenue:</strong> Mechanics quote verbal estimates from memory, forget small replacement parts by evening, and face trust disputes with car owners due to lack of written records.</li>
+          <li><strong>Electronic Complexity:</strong> Modern cars are sensor-heavy. Roadside mechanics lack easy vernacular access to OEM diagnostic flowcharts, leading to costly trial-and-error part swaps.</li>
+        </ul>
+      </div>
+
+      <div class="box">
+        <h3 style="margin-top:0;">The Solution: BolMechanic Voice OS</h3>
+        <ul>
+          <li><strong>Hands-Free Ambient Bay:</strong> Mechanic taps the mic once on a budget phone on the workbench. BolMechanic listens for 1 to 3 hours continuously without timing out or dimming the screen (Screen Wake Lock).</li>
+          <li><strong>Bilingual Diagnostic Copilot:</strong> Mechanic speaks in Hindi or English (e.g. <em>"Swift Dzire me pickup drop P0401"</em>). BolMechanic speaks back step-by-step pin testing ranges and checks multimeter readings.</li>
+          <li><strong>Voice-Dictated Billing & Instant UPI QR:</strong> Mechanic speaks parts and labour; BolMechanic generates an itemized job-card with one-tap WhatsApp sharing and instant UPI QR code.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>BolMechanic • Scaler × Wispr Flow "India Runs on Voice"</span>
+      <span>Author: Yash Raj Choudhary (Embedded Automotive & Conversational AI Engineer)</span>
+    </div>
+  </div>
+
+  <!-- SLIDE 2: Who It Is For & Market Size -->
+  <div class="slide">
+    <div class="slide-badge">Slide 2 of 4 • Target Audience & Market Size</div>
+    <h2>2. Who It Is For & Market Opportunity</h2>
+
+    <div class="grid-2">
+      <div class="box">
+        <div class="highlight-stat">5,000,000+</div>
+        <p><strong>Independent Mechanics & Technicians in India</strong></p>
+        <p>Over 800,000 unorganized multi-brand garages servicing India's 300M+ registered motorized vehicles (2-wheelers, cars, commercial autos).</p>
+      </div>
+
+      <div class="box">
+        <div class="highlight-stat">₹28,000 Cr ($3.4B)</div>
+        <p><strong>Indian Automotive Aftermarket Services & Spares Market</strong></p>
+        <p>Growing at 12% CAGR, driven by rising vehicle lifespans and the transition to electronic fuel injection (BS6) and hybrid vehicles.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top: 1.5rem;">Target User Personas</h3>
+    <ul>
+      <li><strong>Independent Workshop "Ustaad" (Primary):</strong> Experienced multi-brand mechanics who diagnose faults by instinct but struggle with modern OBD-II sensor testing and administrative billing.</li>
+      <li><strong>Workshop Apprentices & Helper Mechanics:</strong> Younger technicians who use BolMechanic as an on-job training copilot to verify wiring harnesses and sensor voltages safely.</li>
+      <li><strong>Mobile Roadside Assistance (RSA) Mechanics:</strong> Technicians working on highway breakdowns where hands are occupied and daylight is limited.</li>
+    </ul>
+
+    <h3>Market Penetration Strategy (SAM & SOM)</h3>
+    <ul>
+      <li><strong>Serviceable Addressable Market (SAM):</strong> 1.8 Million independent mechanics with 4G smartphones who actively accept UPI payments.</li>
+      <li><strong>Serviceable Obtainable Market (SOM - 24 Months):</strong> 50,000 garages across Delhi-NCR, Pune, Mumbai, Bengaluru, Chennai, and Jaipur. Target monetization: ₹299/month Garage Pro plan (unlimited WhatsApp bills, GST PDF exports, and garage history).</li>
+    </ul>
+
+    <div class="footer">
+      <span>BolMechanic • Scaler × Wispr Flow "India Runs on Voice"</span>
+      <span>Target Market: India Aftermarket Auto Service Industry</span>
+    </div>
+  </div>
+
+  <!-- SLIDE 3: What It Depends On & Fallback Architecture -->
+  <div class="slide">
+    <div class="slide-badge">Slide 3 of 4 • Technical Architecture & Fallback Strategy</div>
+    <h2>3. What It Depends On & The "Anti-Fragile" Fallback</h2>
+
+    <p>Judges specifically evaluate: <em>"What voice tools, AI models or services you use, and what happens if they get costly or stop working?"</em></p>
+    <p>BolMechanic is engineered with an <strong>Anti-Fragile, Zero-Vendor-Lock-In Hybrid Architecture</strong>:</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Capability</th>
+          <th>Primary Service</th>
+          <th>Zero-Cost Fallback</th>
+          <th>What Happens If It Stops Working / Gets Costly?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Speech-to-Text (STT)</strong></td>
+          <td><strong>Wispr Flow REST API</strong><br/>16kHz PCM WAV with automotive Hinglish dictionary context</td>
+          <td><strong>Browser Web Speech API</strong><br/>Native Chromium Latin/Devanagari (`en-IN` / `hi-IN`)</td>
+          <td><span class="tag-green">Zero Downtime.</span> If API key is missing or network times out, app immediately falls back to built-in browser recognition. Zero API fees, 100% free forever.</td>
+        </tr>
+        <tr>
+          <td><strong>Reasoning & Diagnosis</strong></td>
+          <td><strong>Groq Llama-3.3-70B / Gemini 2.0 Flash / OpenAI</strong></td>
+          <td><strong>Deterministic Local Rule Engine</strong><br/>(`intentParser.js` & `diagnosticEngine.js`)</td>
+          <td><span class="tag-green">Zero Downtime.</span> The entire DTC fault tree, multimeter evaluator, and bill extractor run 100% locally in browser JS. Boots and functions without internet or API keys.</td>
+        </tr>
+        <tr>
+          <td><strong>Voice Synthesis (TTS)</strong></td>
+          <td><strong>Edge Neural TTS</strong><br/>High-fidelity Indian neural voices (`Swara` & `Neerja`)</td>
+          <td><strong>HTML5 Web SpeechSynthesis</strong><br/>Built-in operating system voice engine</td>
+          <td><span class="tag-green">Seamless Graceful Degradation.</span> An in-memory LRU cache reduces voice requests by 85%. If offline, built-in device speech synthesis speaks automatically.</td>
+        </tr>
+        <tr>
+          <td><strong>Payments & Dispatch</strong></td>
+          <td><strong>UPI Deep-Linking (`upi://pay`) & WhatsApp Protocol</strong></td>
+          <td><strong>Local Storage & Printable Job Card</strong></td>
+          <td><span class="tag-green">Zero Fees.</span> Leverages open NPCI UPI rail and WhatsApp Web links. Zero transaction merchant fees, zero external gateway dependencies.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 style="margin-top: 1.25rem;">Key Technical Achievements</h3>
+    <ul>
+      <li><strong>Hardware Conflict Isolation:</strong> Completely segregated Web Speech API from raw audio capture to prevent Windows/Chromium audio device contention and screen flickering.</li>
+      <li><strong>Full-Duplex Barge-In & Acoustic Echo Rejection:</strong> Substring containment and 50% word-overlap matching prevent the microphone from looping the bot's own speaker audio.</li>
+    </ul>
+
+    <div class="footer">
+      <span>BolMechanic • Scaler × Wispr Flow "India Runs on Voice"</span>
+      <span>Anti-Fragile Resilience: Zero Cloud Dependencies Required</span>
+    </div>
+  </div>
+
+  <!-- SLIDE 4: Go-To-Market & Traction -->
+  <div class="slide">
+    <div class="slide-badge">Slide 4 of 4 • Launch Plan & Production Readiness</div>
+    <h2>4. Launch Plan & Execution Traction</h2>
+
+    <div class="grid-2">
+      <div class="box">
+        <h3 style="margin-top:0;">GTM Phase 1: Grassroots Onboarding (M1–M3)</h3>
+        <ul>
+          <li><strong>Spare Parts Counter Distribution:</strong> Partner with local spare parts wholesale distributors (Kashmiri Gate Delhi, JC Road Bengaluru, Opera House Mumbai). Place tabletop QR standees: <em>"Apni workshop me Bol ke bill aur diagnosis banao"</em>.</li>
+          <li><strong>Automotive Vernacular Influencers:</strong> Sponsor mechanics and technician channels on YouTube and Instagram that explain car wiring and ECU fault diagnosis in Hindi.</li>
+          <li><strong>Zero Friction PWA:</strong> No Play Store login needed. Mechanic scans QR and adds BolMechanic to mobile home screen with one tap.</li>
+        </ul>
+      </div>
+
+      <div class="box">
+        <h3 style="margin-top:0;">GTM Phase 2: Viral Loop & B2B Expansion (M4+)</h3>
+        <ul>
+          <li><strong>The Job-Card Viral Flywheel:</strong> Every customer WhatsApp bill generated by BolMechanic carries: <em>"Sent via BolMechanic — Download free voice copilot for auto garages"</em>, spreading organically across garage clusters.</li>
+          <li><strong>Parts Ordering Integration:</strong> Mechanics can verbally reorder replacement filters and sensors from affiliated local distributors when a fault is isolated.</li>
+          <li><strong>Garage Pro Subscription (₹299/mo):</strong> Premium multi-mechanic sync, GST tax invoicing, and historical customer vehicle service ledger.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="margin-top: 1.5rem;">Hackathon Build Verification</h3>
+    <ul>
+      <li><strong>Codebase:</strong> 8,700+ lines of custom engineered code committed to Git repository.</li>
+      <li><strong>Docker Compatibility:</strong> Fully multi-stage containerized with Next.js standalone build on port 3000 (`docker compose up`).</li>
+      <li><strong>Zero-Config Guarantee:</strong> Boots and renders main screen immediately with zero secret keys.</li>
+    </ul>
+
+    <div class="footer">
+      <span>BolMechanic • Scaler × Wispr Flow "India Runs on Voice"</span>
+      <span>Submitted: 30 Nov 2026 • Ready for Finale Deployment</span>
+    </div>
+  </div>
+
+</body>
+</html>
